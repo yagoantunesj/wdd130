@@ -134,6 +134,7 @@ form {
 
 form button {
     margin-top: auto;
+    background-color: var(--cor-destaque2);
 }
 
 input,
