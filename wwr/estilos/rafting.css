@@ -20,6 +20,9 @@
 body {
     font-family: var(--fonte-body);
     color: var(--cor-destaque1);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
 header {
@@ -60,6 +63,10 @@ footer {
     margin: 0 auto;
 }
 
+main {
+    flex: 1;
+}
+
 h1,
 h2 {
     font-family: var(--fonte-titulo);
@@ -67,21 +74,18 @@ h2 {
     text-align: center;
 }
 
-/*//////////*/
-
 .map {
     flex: 1;
 }
 
 .map iframe {
     width: 100%;
-    height: 350px;
+    height: 100%;
 }
 
 section {
     margin-top: 10px;
     border: 1px solid rgb(0 0 0 / 0.1);
-    padding: 10px;
 }
 
 main p {
@@ -89,9 +93,15 @@ main p {
     color: var(--cor-primaria);
 }
 
+.pagina-contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
 .contato {
     display: flex;
-    justify-content: space-between;
     gap: 15px;
 }
 
@@ -141,6 +151,10 @@ textarea {
     margin-top: 10px;
 }
 
+.funcionarios img {
+    width: 180px;
+}
+
 figure img {
     width: 100px;
     height: auto;
@@ -171,7 +185,7 @@ article {
     height: auto;
 }
 
-.hero h1 {
+.hero > h1 {
     position: absolute;
     top: 20px;
     width: 100%;
@@ -189,11 +203,15 @@ article {
 }
 
 .hero article {
-    background-color: #264653;
+    background-color: var(--cor-destaque1);
     opacity: 0.9;
     color: #fff;
     position: absolute;
     top: 450px;
+}
+
+.hero article p {
+    color: #fff;
 }
 
 .galeria {
@@ -255,4 +273,195 @@ footer p {
 .redes-sociais img {
     width: 25px;
     height: auto;
+}
+
+/* pagina index */
+
+.hero-conteudo {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    width: 60%;
+    padding: 15px;
+    background-color: rgb(38 70 83 / 0.85);
+}
+
+.hero-conteudo h1 {
+    color: #fff;
+    text-align: left;
+    font-size: 1.8rem;
+}
+
+.hero-conteudo p {
+    color: #fff;
+    text-align: left;
+    padding: 0.5rem 0;
+}
+
+.botao-principal {
+    display: inline-block;
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-destaque1);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.botao-principal:hover {
+    background-color: var(--cor-destaque2);
+}
+
+.subtitulo {
+    display: block;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: var(--cor-secundaria);
+}
+
+.introducao h2 {
+    margin: 5px 0;
+}
+
+.atividades {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.card-atividade {
+    border: 1px solid rgb(0 0 0 / 0.1);
+}
+
+.card-atividade img {
+    display: block;
+    width: 100%;
+    height: 200px;
+}
+
+.atividade-conteudo h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-primaria);
+    text-align: center;
+}
+
+.atividade-conteudo a,
+.link-passeio {
+    display: block;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--cor-destaque1);
+}
+
+.atividade-conteudo a:hover,
+.link-passeio:hover {
+    color: var(--cor-secundaria);
+}
+
+.acao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--cor-primaria);
+}
+
+.acao h2,
+.acao p {
+    color: #fff;
+    text-align: left;
+}
+
+.acao .subtitulo {
+    text-align: left;
+    color: var(--cor-destaque2);
+}
+
+.acao .botao-principal {
+    white-space: nowrap;
+}
+
+section.newsletter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    align-items: center;
+}
+
+.newsletter-texto h2,
+.newsletter-texto p,
+.newsletter-texto .subtitulo {
+    text-align: left;
+}
+
+.hero-conteudo .subtitulo {
+    text-align: left;
+}
+
+.passeios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.card-passeio {
+    border: 1px solid rgb(0 0 0 / 0.1);
+}
+
+.card-passeio img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.passeio-info {
+    text-align: center;
+}
+
+.nivel {
+    display: inline-block;
+    margin-top: 5px;
+    padding: 3px 6px;
+    border-radius: 3px;
+    background-color: var(--cor-destaque2);
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.passeio-info ul {
+    list-style: none;
+    text-align: left;
+    margin: 10px 0;
+}
+
+.passeio-info li {
+    padding: 4px 0;
+    border-bottom: 1px solid rgb(0 0 0 / 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+    border: 1px solid rgb(0 0 0 / 0.1);
+}
+
+th {
+    background-color: var(--cor-primaria);
+    color: #fff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgb(0 0 0 / 0.05);
 }
